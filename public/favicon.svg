@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563EB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E40AF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="url(#grad)"/>
+  <!-- Briefcase icon -->
+  <rect x="25" y="35" width="50" height="35" rx="3" fill="white" opacity="0.95"/>
+  <rect x="30" y="40" width="40" height="25" rx="2" fill="none" stroke="url(#grad)" stroke-width="2"/>
+  <!-- Handle -->
+  <path d="M 35 40 L 35 30 Q 35 25 40 25 L 60 25 Q 65 25 65 30 L 65 40" 
+        fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <!-- Lock/clasp -->
+  <rect x="47" y="45" width="6" height="8" rx="1" fill="url(#grad)"/>
+  <!-- Text "W" for WorkForce -->
+  <text x="50" y="85" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="white" text-anchor="middle">W</text>
+</svg>
+
